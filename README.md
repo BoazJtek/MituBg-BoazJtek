@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/86dcf7b6-683a-423e-bb7f-09fbf024d080
-
 BoazJtek Custom HyperOS UI — Cyber Workshop Edition 🛠️🐰
 
 Engineered for those who refuse stock.
@@ -10,6 +6,17 @@ A private, bespoke UI concept crafted exclusively by BoazJtek, elevating the sta
 • Layered Glass Interface — Precision-balanced translucent panels built for effortless readability.
 • Bespoke Typography Styling — High-contrast custom font treatment for a distinct, non-stock identity.
 • Lightweight & Optimized — Engineered from scratch with zero bloat for smooth everyday performance.
+
+📱 Compatibility & Requirements
+
+⚠️ Note: Rooted Device Required. This module will not work on non-rooted or stock locked-bootloader devices.
+• Android Version: Android 14 / Android 15 / Android 16 (SDK 27 – 36)
+• ROM Variants: Xiaomi HyperOS & HyperOS 2 / 3 (All Regions — China, Global, EEA, IN, ID, TW, RU, & Xiaomi.eu)
+• Required Setup: Root Access (KernelSU / Magisk / APatch) + Zygisk + LSPosed / Vector Framework (Scoped to System Settings)
+
+📸 Live UI Showcase
+
+(I-drag and drop mo dito ang mitu_demo.mp4 o mitu_preview.png sa GitHub editor)
 
 🔒 Exclusive & Proprietary Notice
 
